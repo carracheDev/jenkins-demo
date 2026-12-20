@@ -20,6 +20,6 @@ class CalculatriceTest {
 
         int resultat = calculatrice.multiplier(4, 3);
 
-        assertEquals(15, resultat);
+        assertEquals(12, resultat);
     }
 }
